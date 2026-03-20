@@ -4,7 +4,7 @@ set -euo pipefail
 
 DIST_DIR="dist"
 SRC_DIR="src"
-APPS=("zed" "vscode" "paint")
+APPS=("zed" "vscode" "paint" "2nd_sumatra" "insiders")
 LDFLAGS="-s -w -H windowsgui"
 COMMON_FLAGS="-trimpath -ldflags \"$LDFLAGS\""
 
